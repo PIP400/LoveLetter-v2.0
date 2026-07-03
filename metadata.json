@@ -1,0 +1,6 @@
+{
+  "name": "Gentle Love Letter Creator",
+  "description": "An elegant, interactive love letter writer to craft, refine, and share gentle, controlled confessions without explicit declarations of 'love'. Features realistic blooming flowers, elegant digital parchment, and a soft falling rose petal effect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
